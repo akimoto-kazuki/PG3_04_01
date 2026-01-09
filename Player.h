@@ -1,26 +1,33 @@
 #pragma once
+
+#include "math/Vector2.h"
+
+using namespace KamataEngine;
+
 class Player
 {
-	struct Vector2
-	{
-		float x;
-		float y;
-	};
+
+private:
+
+	// 位置
+	Vector2 position_;
+
+	// 速さ
+	float speed_ = 2.0f;
+
 public:
 
 	void Initialize();
-	void Update(char* keys);
+
+	void Update();
+
 	void Draw();
-	void InputMove(char* keys);
 
-	Vector2 GetPlayerPos()const { return playerPos_; }
+	/// 右移動
+	void MoveRight();
 
-private:
-	//自機の位置
-	Vector2 playerPos_ ;
-	//自機サイズ
-	const float playerSize = 50.0f;
-	//自機の速度
-	const float playerSpeed = 5.0f;
+	/// 左移動
+	void MoveLeft();
+
 };
 
