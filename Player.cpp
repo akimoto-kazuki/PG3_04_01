@@ -1,4 +1,4 @@
-﻿#include "Player.h"
+#include "Player.h"
 #include <Novice.h>
 
 void Player::Initialize() {

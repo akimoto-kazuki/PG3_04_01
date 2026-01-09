@@ -1,4 +1,4 @@
-﻿#pragma once
+#pragma once
 
 #include "math/Vector2.h"
 
@@ -28,5 +28,6 @@ public:
 
 	/// 左移動
 	void MoveLeft();
+
 };
 
